@@ -26,3 +26,13 @@ article {
   text-decoration: none;
   font-weight: bold;
 }
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 12px;
+  background: #1a0a3d;
+  border-bottom: 2px solid #00ffff;
+}
+.navbar a { color: #00ffff; text-decoration: none; font-weight: bold; }
+.navbar a:hover { color: #ff00ff; }
